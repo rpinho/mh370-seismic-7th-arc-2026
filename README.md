@@ -1,5 +1,7 @@
 # MH370: public land seismometers, 7th arc, 00:19 to 00:35 UTC, 8 March 2014
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158776.svg)](https://doi.org/10.5281/zenodo.25158776)
+
 A search of 17 public land and island seismometers for an impulsive signal (P wave or T-phase). The design freeze is author-reported: it was frozen locally before any waveform was downloaded, with no independent registration (TIMELINE.md). The source grid is a 25-point approximation of the 7th Inmarsat arc from 20°S to 40°S (up to ~34 km off the reference arc), with origin times in the minutes after the last satellite message. Seismometer data only. Hydrophone and CTBTO hydroacoustic data are not used.
 
 ## Result

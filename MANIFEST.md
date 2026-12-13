@@ -4,12 +4,12 @@ Every file in this release, with SHA-256. Nothing else is part of the release (n
 
 | File | Bytes | SHA-256 | Role |
 |---|---|---|---|
-| CITATION.cff | 507 | `2376fc9cc9a106c41bf30ac0b6de249179e601116cdf9bea02e22fc50287c817` | citation metadata |
+| CITATION.cff | 538 | `841a970abe64f49f833eba57d4ef49203b77addcd5cad2fc4015421775877e22` | citation metadata |
 | FREEZE.md | 7676 | `018fb376f68b10a1f7244fc15d8d7c730f4318d3cb29f186f80020a285a19e1c` | design as frozen (historical, unchanged) |
 | FREEZE_AMENDMENTS.md | 9419 | `85f447154180f16ba6dca41d131f8e5115bc1c5ac83d4196cf7e883eec90ae8d` | frozen vs as-run vs post-hoc; source map |
 | LICENSE | 2099 | `76c9c13ef0cf811fed0e6509b7cdcaf750762fc26a9cce046bc0526337238ac8` | licence and data credits |
 | PRIOR_ART.md | 1708 | `5c3d81383fc504b277c37d4ce0fa4874e29955dd8bb8ec04fec21edee5c605ee` | prior work |
-| README.md | 4285 | `93f4224ee773d99c5d083503143f7fa641618087a93378828d04dc7ec79bc646` | overview and status |
+| README.md | 4394 | `8fc26ade801b5bd6287af21270387ca5beb6faa7dc83ca84de1c2235c739af1e` | overview and status |
 | RESULT.md | 13899 | `a38c5dde48265384072d5428b428d519e924e17920fd32a46aba191a40bd3bd8` | full result, caveats, rerun |
 | STATIONS.md | 1795 | `ae13555b31508191c00fbb4303947f79499e0b0466dfda12323863b2dde89fef` | station/channel manifest and exclusions |
 | TIMELINE.md | 1884 | `dcad9d050165ab61ead9feab38b472eaf65bfadd643d310e4e2f824e499d4d52` | file-system times |
