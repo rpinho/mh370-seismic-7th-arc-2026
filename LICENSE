@@ -1,0 +1,29 @@
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text and derived result tables (results/*.json) in this repository are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+This repository contains no seismic waveforms or station metadata. code/download.sh fetches them from the
+data centres, and they stay under their providers' terms. If you use them, cite the networks and services:
+
+Seismic networks (FDSN network DOIs, as given in the StationXML):
+- AU  Australian National Seismograph Network (ANSN). doi:10.26186/144675
+- G   GEOSCOPE, French Global Network of Seismological Broadband Stations. doi:10.18715/GEOSCOPE.G
+- GE  GEOFON Program, GFZ Potsdam. doi:10.14470/TR560404
+- II  Global Seismograph Network - II (GSN/II). doi:10.7914/SN/II
+- IU  Global Seismograph Network (GSN - IRIS/USGS). doi:10.7914/SN/IU
+- S1  Australian Seismometers in Schools (AuSIS). doi:10.7914/SN/S1
+(S1 stations were candidates but none passed the inclusion rule; the DOI is listed because S1 data were screened.)
+
+Data services (accessed 2026-12-13):
+- EarthScope Data Services FDSN web services (formerly IRIS DMC), https://service.earthscope.org/fdsnws/
+- GEOFON FDSN web services, GFZ, https://geofon.gfz.de/fdsnws/
+- USGS ANSS Comprehensive Earthquake Catalog (ComCat), https://earthquake.usgs.gov/fdsnws/event/1/
+
+data/usgs_comcat_snapshot_2026-12-13.csv is the USGS catalogue query used for calibration and controls, archived
+for reproducibility. It is a US Government work in the public domain.
+data/ne_10m_coastline.geojson is the Natural Earth 1:10m coastline (public domain; naturalearthdata.com), from
+github.com/nvkelso/natural-earth-vector at commit a726d63745ff99cf26a03ae1c7cfb0d4f12fa517, used in the post-hoc analysis.
+data/isc_event_604091439_2026-12-13.txt is one event record from the ISC Bulletin (International Seismological Centre,
+On-line Bulletin, https://doi.org/10.31905/D808B830), accessed 2026-12-13, kept for provenance of one magnitude value.
+referee/ holds the AI referee reports on this work.

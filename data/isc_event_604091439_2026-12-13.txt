@@ -1,0 +1,9 @@
+# ISC FDSN event query, accessed 2026-12-13
+# http://www.isc.ac.uk/fdsnws/event/1/query?starttime=2014-03-04T23:00:00&endtime=2014-03-04T23:30:00&minlatitude=-40&maxlatitude=-25&minlongitude=95&maxlongitude=115&format=text
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+604091439|2014-03-04T23:14:15.203|-33.1006|106.0442|10.0|ISC|ISC|ISC|608060589|MS|3.65|ISC|West of Australia|earthquake
+# Agencies whose data contributed towards the results of this search:
+# BJI       China Earthquake Networks Center                                                 China
+# IDC       International Data Centre, CTBTO                                                 Austria
+# ISC       International Seismological Centre                                               United Kingdom
+# NEIC      National Earthquake Information Center                                           U.S.A.

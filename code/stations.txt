@@ -1,0 +1,17 @@
+G AIS 00 BHZ earthscope
+G PAF 00 BHZ earthscope
+G RODM 00 BHZ earthscope
+II COCO 10 BHZ earthscope
+AU XMIS -- BHZ earthscope
+II DGAR 00 BHZ earthscope
+IU NWAO 00 BHZ earthscope
+AU MUN -- BHZ earthscope
+AU RKGY -- SHZ earthscope
+AU BLDU -- BHZ earthscope
+AU KLBR -- SHZ earthscope
+AU MORW -- BHZ earthscope
+AU GIRL -- BHZ earthscope
+IU MBWA 00 BHZ earthscope
+GE CISI -- BHZ geofon
+GE JAGI -- BHZ geofon
+IU CASY 00 BHZ earthscope

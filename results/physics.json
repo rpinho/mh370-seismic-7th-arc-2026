@@ -1,0 +1,95 @@
+{
+ "label": "SCENARIO calculation, not a bound. Magnitude-energy relations are historical scales; substituting this pipeline's mb-like midpoints into them is not a valid conversion.",
+ "assumptions": {
+  "mass_kg": 170000.0,
+  "speeds_m_per_s": [
+   200.0,
+   300.0
+  ],
+  "efficiency_scenarios": [
+   "1e-6",
+   "1e-4",
+   "1e-3",
+   "1e-2 (extra scenario)"
+  ]
+ },
+ "KE_J": {
+  "200.0": 3400000000.0,
+  "300.0": 7650000000.0
+ },
+ "scenarios": {
+  "1e-6": {
+   "E_lo_J": 3400.0,
+   "E_hi_J": 7650.0,
+   "m_lo": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 1.9714495487676063,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": -0.84568072197183
+   },
+   "m_hi": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 2.1181922646473406,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": -0.6108923765642548
+   }
+  },
+  "1e-4": {
+   "E_lo_J": 340000.0,
+   "E_hi_J": 765000.0,
+   "m_lo": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 2.8047828821009397,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 0.4876526113615037
+   },
+   "m_hi": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 2.951525597980674,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 0.7224409567690783
+   }
+  },
+  "1e-3": {
+   "E_lo_J": 3400000.0,
+   "E_hi_J": 7650000.0,
+   "m_lo": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 3.2214495487676067,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 1.1543192780281704
+   },
+   "m_hi": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 3.3681922646473406,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 1.389107623435745
+   }
+  },
+  "1e-2 (extra scenario)": {
+   "E_lo_J": 34000000.0,
+   "E_hi_J": 76500000.0,
+   "m_lo": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 3.6381162154342728,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 1.820985944694837
+   },
+   "m_hi": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 3.7848589313140075,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 2.0557742901024114
+   }
+  }
+ },
+ "synthetic_midpoints_under_substitution": {
+  "M50": {
+   "m": 4.475344451493267,
+   "E_J": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 3473974958.4374714,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 325849213620.5075
+   }
+  },
+  "M90": {
+   "m": 4.662858031410438,
+   "E_J": {
+    "historical_unified_m (log10 E = 2.4 m - 1.2)": 9791726522.919077,
+    "historical_Ms (log10 E = 1.5 Ms + 4.8)": 622711730755.0575
+   }
+  }
+ },
+ "ratios_under_substitution": {
+  "note": "Ratio of the M50 energy (historical unified-m relation) to the top of each scenario. Arithmetic only; no margin or detection probability follows.",
+  "decades_vs_1e-2_scenario_top": 1.6571652484302253,
+  "decades_vs_1e-3_scenario_top": 2.6571652484302253,
+  "efficiency_needed_for_M50_energy_300_200_m_per_s": [
+   0.45411437365195706,
+   1.0217573407169034
+  ]
+ }
+}
