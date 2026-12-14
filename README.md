@@ -1,6 +1,8 @@
 # MH370: public land seismometers, 7th arc, 00:19 to 00:35 UTC, 8 March 2014
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158776.svg)](https://doi.org/10.5281/zenodo.25158776)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25210486.svg)](https://doi.org/10.5281/zenodo.25210486)
+
+Latest version: [10.5281/zenodo.25210486](https://doi.org/10.5281/zenodo.25210486) · all versions: [10.5281/zenodo.25158775](https://doi.org/10.5281/zenodo.25158775)
 
 ## Changelog
 - v1.1.0 (2026-12-14): prior-work additions after an independent re-review; results unchanged.

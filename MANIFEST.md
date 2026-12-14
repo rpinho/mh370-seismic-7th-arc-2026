@@ -9,7 +9,7 @@ Every file in this release, with SHA-256. Nothing else is part of the release (n
 | FREEZE_AMENDMENTS.md | 10649 | `21463009be8e3be371eb2a9daccaa18bb4bc01b6a1867eb249e4d3cec17059e0` | frozen vs as-run vs post-hoc; source map |
 | LICENSE | 2099 | `76c9c13ef0cf811fed0e6509b7cdcaf750762fc26a9cce046bc0526337238ac8` | licence and data credits |
 | PRIOR_ART.md | 9291 | `d036281c2677ba179ec11a9010ae9f71e8594c6063aa4a3bec99b39a0a42fa1f` | prior work |
-| README.md | 10891 | `22338efb17a70ad76a97f7750783a264cc0b0c6271439dd83b5b5931785be091` | overview and status |
+| README.md | 11059 | `c40351eeebfcccab8be63576e1619c86f00d7432af8d7e5a8ba839a6153df7c9` | overview and status |
 | RESULT.md | 13899 | `a38c5dde48265384072d5428b428d519e924e17920fd32a46aba191a40bd3bd8` | full result, caveats, rerun |
 | STATIONS.md | 1795 | `ae13555b31508191c00fbb4303947f79499e0b0466dfda12323863b2dde89fef` | station/channel manifest and exclusions |
 | TIMELINE.md | 1884 | `dcad9d050165ab61ead9feab38b472eaf65bfadd643d310e4e2f824e499d4d52` | file-system times |
