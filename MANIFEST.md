@@ -4,12 +4,12 @@ Every file in this release, with SHA-256. Nothing else is part of the release (n
 
 | File | Bytes | SHA-256 | Role |
 |---|---|---|---|
-| CITATION.cff | 538 | `841a970abe64f49f833eba57d4ef49203b77addcd5cad2fc4015421775877e22` | citation metadata |
+| CITATION.cff | 600 | `0245b661309a4556a52490c20ebaa0050626b741bb20c6ee380d6c1702199e65` | citation metadata |
 | FREEZE.md | 7676 | `018fb376f68b10a1f7244fc15d8d7c730f4318d3cb29f186f80020a285a19e1c` | design as frozen (historical, unchanged) |
-| FREEZE_AMENDMENTS.md | 9419 | `85f447154180f16ba6dca41d131f8e5115bc1c5ac83d4196cf7e883eec90ae8d` | frozen vs as-run vs post-hoc; source map |
+| FREEZE_AMENDMENTS.md | 10649 | `21463009be8e3be371eb2a9daccaa18bb4bc01b6a1867eb249e4d3cec17059e0` | frozen vs as-run vs post-hoc; source map |
 | LICENSE | 2099 | `76c9c13ef0cf811fed0e6509b7cdcaf750762fc26a9cce046bc0526337238ac8` | licence and data credits |
-| PRIOR_ART.md | 1708 | `5c3d81383fc504b277c37d4ce0fa4874e29955dd8bb8ec04fec21edee5c605ee` | prior work |
-| README.md | 4394 | `8fc26ade801b5bd6287af21270387ca5beb6faa7dc83ca84de1c2235c739af1e` | overview and status |
+| PRIOR_ART.md | 9291 | `d036281c2677ba179ec11a9010ae9f71e8594c6063aa4a3bec99b39a0a42fa1f` | prior work |
+| README.md | 10891 | `22338efb17a70ad76a97f7750783a264cc0b0c6271439dd83b5b5931785be091` | overview and status |
 | RESULT.md | 13899 | `a38c5dde48265384072d5428b428d519e924e17920fd32a46aba191a40bd3bd8` | full result, caveats, rerun |
 | STATIONS.md | 1795 | `ae13555b31508191c00fbb4303947f79499e0b0466dfda12323863b2dde89fef` | station/channel manifest and exclusions |
 | TIMELINE.md | 1884 | `dcad9d050165ab61ead9feab38b472eaf65bfadd643d310e4e2f824e499d4d52` | file-system times |
@@ -22,11 +22,13 @@ Every file in this release, with SHA-256. Nothing else is part of the release (n
 | code/grid.py | 1808 | `f52ceda72a926687c0a3156fc8ee0445e4ec9239a5cf2cfdb142104b2e61c634` | travel times |
 | code/physics.py | 2705 | `8307107e9b033a12f34a5bedcd945c38230b2debbb326911dd421be733819fd2` | energy scenario (labelled) |
 | code/ponly.py | 671 | `cbb64e5ef9e6806b8beca68ecb524a316e61b5eb24ae5a268825ec9ee308ab0a` | single-band fits (exploratory) |
+| code/posthoc_casy2019.py | 2940 | `643548d498922503528fbf3d8eee0ebae9068f1e88df65eb8ed7845ba95bd58b` | post-hoc diagnostic of the 2019 IU.CASY pick (v1.1.0) |
 | code/posthoc_export.py | 1239 | `63ba4818e6b6e309da5c7fd835bf292e21a2d064b7073325a009adeab2bb4496` | post-hoc land-leg table |
+| code/posthoc_java.py | 7487 | `498cf96281e7466e32c3f94b685e46e24e11ea762e76329c0648c656c8ad2a67` | post-hoc single-location check, 2026 Java candidate (v1.1.0) |
 | code/posthoc_tail.py | 2522 | `f2078fd22d2d462b315905d10ae9aad0c0aa8cc40f147166f274e12d5e31fef4` | post-hoc cutoff diagnostic |
 | code/posthoc_tmask.py | 8972 | `702f4909bd60bd893e17d7e3925aad87253efdb83d928a33b71328a9cf416bca` | post-hoc T-path restriction |
 | code/preprocess.py | 2700 | `0d90643861d12d0463a0b2fcecf2cda6eb6909b8e0f0f1d4aa751aaf406495a4` | response removal, 20 sps velocity |
-| code/run_all.sh | 4186 | `62fba27cfff00c8954babd03b573ba8fea2176275694c68f404e640fd0be0807` | staged rebuild with input, cache and control checks |
+| code/run_all.sh | 4449 | `10e2542f9c2468c65f7f1b5d02498f7c499290181320398a85c74069bdb94831` | staged rebuild with input, cache and control checks |
 | code/search.py | 10713 | `60c0c7c519fb99aa30db795e1064e1f5416f650d1744f2aa5be30f0a5851fc28` | frozen search, null, injections, controls, target |
 | code/stations.txt | 428 | `de7597ac2c196e6a592d08d6885a0c06307d1f1608ba2651107d365cf2302e27` | final 17-station manifest (NET STA LOC CHA SERVICE) |
 | code/taper_check.py | 3695 | `8d78e57872b09b0909af6d461bad227585b0c72439c96a7e53e284d9cbf27a11` | post-hoc taper check |
@@ -44,9 +46,11 @@ Every file in this release, with SHA-256. Nothing else is part of the release (n
 | results/ponly.json | 146 | `b9196033f3a9393af36e6af527ecbca8b506dfd6a3ef229ff538fbce6b5631d1` | frozen result |
 | results/posctrl_java_result.json | 234 | `f5cedba470841dbdca553d8deedea730a99b28fdb289b6dfd2289576f426d2b5` | frozen result |
 | results/posctrl_main_result.json | 259 | `13eb659e68ff556d231f788a4e0e629a4d7a023b6d62befbeb9221f9f5a9de84` | frozen result |
+| results/posthoc_casy2019.json | 5767 | `461e1e26eb08ff311cdc15e6f0c4baba52d3a686184a454d063f7c7eba7c0638` | post-hoc result (v1.1.0) |
 | results/posthoc_island.json | 1027 | `08e0ef60a9cf23fdb52636631c1babe48f6c2a25c43b69a50414ee89206795ea` | post-hoc result |
 | results/posthoc_island_injections.csv | 11404 | `132287f5678e61018ececf94543c9fccefae24054ba7426e04337f59234d1151` | post-hoc result |
 | results/posthoc_island_null.csv | 27867 | `e777595c9f8d93bc4d7cbd2b51b9d374ca04aef69ba74e303b6e3d15af597015` | post-hoc result |
+| results/posthoc_java.json | 4425 | `2790887e71dd7012b40b33156347d1b0838c85d19dcba83fb04df94bbcce019b` | post-hoc result (v1.1.0) |
 | results/posthoc_landlegs.json | 10697 | `f34da33ff2f8ff92c0656692f06d9a78a80e6c2d54b4f5374dbc2b7721c60b4c` | post-hoc result |
 | results/posthoc_leg50.json | 1032 | `5bb6dc1f6ce46c4a4b069afb703deddd5b0859d850b327b956c6a3983d804097` | post-hoc result |
 | results/posthoc_leg50_injections.csv | 11467 | `cc03adb0f87d9d8de07e5b79c16e21fa8499d684ed7fae2ba5edc49a136155f8` | post-hoc result |
@@ -63,3 +67,6 @@ Every file in this release, with SHA-256. Nothing else is part of the release (n
 ## Clean rebuild check (2026-12-13)
 The `post` stage of code/run_all.sh (control gate, target, physics, land legs, the three post-hoc T sets with injections, cutoff diagnostic, taper check) was rerun in a fresh directory. That directory held a copy of this release's code/ and data/, plus raw/ and proc/ and only the frozen-stage inputs in out/ (feature files, stations_used.json, null_arc.npy, calib.json and the control results). These results came out byte-identical to the files above: target_result.json, physics.json, posthoc_landlegs.json, posthoc_none.json, posthoc_leg50.json, posthoc_island.json, posthoc_tail.json, posthoc_taper_check.json. So did the regenerated travel-time cache and the three post-hoc null arrays. The CSV tables in results/ were written by that rebuild.
 The download, process and frozen stages were not rerun from scratch for this check.
+
+## v1.1.0 rebuild check (2026-12-14)
+code/posthoc_casy2019.py and code/posthoc_java.py were rerun in a fresh directory holding a copy of this release's code/, data/ and results/, plus raw/, proc/ and only the frozen-stage inputs in out/ (feature files, stations_used.json, calib.json, target_result.json). Both JSON files came out byte-identical to the ones in results/ (rerun after the final code edit). The same directory first reproduced results/posctrl_java_result.json byte for byte with `search.py posctrl_java`.

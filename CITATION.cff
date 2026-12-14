@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this, please cite it as below."
-title: "MH370: a locally frozen search of public land seismometers for an impulsive signal on the 7th arc (8 March 2014, 00:19-00:35 UTC)"
+title: "MH370: a search of public land seismometers for an impulsive signal on the 7th arc (8 March 2014, 00:19-00:35 UTC), with an author-recorded design freeze (not pre-registered)"
 authors:
   - family-names: Pinho
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
 license: CC-BY-4.0
-date-released: 2026-12-13
+version: "1.1.0"
+date-released: 2026-12-14
 doi: "10.5281/zenodo.25158776"
 repository-code: "https://github.com/rpinho/mh370-seismic-7th-arc-2026"
 keywords: [MH370, seismology, T-phase, injection test, non-detection]

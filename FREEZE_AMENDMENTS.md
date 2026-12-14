@@ -40,6 +40,10 @@ Added after R2 (2026-12-13):
 - `code/taper_check.py`: 8 March reprocessed with remove_response(taper=False) for all 17 stations, target rescored against the frozen null (results/posthoc_taper_check.json). The null windows were not reprocessed. A full reprocessing of all 15 days with the taper off was not done.
 - Post-hoc null scores and injection trials are now written as CSV (results/posthoc_*_null.csv, posthoc_*_injections.csv) by the clean rebuild.
 
+Added in v1.1.0 (2026-12-14, after an independent re-review pointed to prior work):
+- `code/posthoc_casy2019.py`: where Anderson's 2019 IU.CASY T-wave pick (01:10:40 UTC) sits in the frozen search: implied origin time per grid point, CASY's z near the pick and how often CASY reaches it, and the per-station values in the released best T cell (results/posthoc_casy2019.json). A diagnostic, not a test.
+- `code/posthoc_java.py`: a single-location test at 8.36S 107.92E, origin 00:27:04 UTC, outside the 20-40S grid (results/posthoc_java.json). The frozen code is used unchanged except for the source, the origin time and, for the primary version, a single origin time instead of a 16-minute scan (common.WIN set to 0 at run time). It has its own 600-window null from the frozen null start times, its own injections (frozen grid and seeds) and a nearby catalogued event for context. The secondary version keeps the 16-minute scan. The same nulls also score Anderson's 2018 Java Anomaly origin, 01:15:18 UTC, outside our window. README section "Post-hoc check: the 2026 Java candidate".
+
 ## 4. Where the ancillary numbers come from
 | Number | Source |
 |---|---|
@@ -50,6 +54,8 @@ Added after R2 (2026-12-13):
 | Coefficient standard errors 0.094 / 0.0039 | results/calib.json (covariance) |
 | Effective cutoffs and drop-one-day ranges | results/posthoc_tail.json |
 | Taper check | results/posthoc_taper_check.json |
+| IU.CASY 2019 pick diagnostic (v1.1.0) | results/posthoc_casy2019.json |
+| Java candidate post-hoc check (v1.1.0) | results/posthoc_java.json |
 | Zero-fuel weight 174,369 kg | Malaysian safety investigation report, as cited by R1 and R2 |
 
 ## Release edit (after R2)

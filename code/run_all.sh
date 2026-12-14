@@ -5,7 +5,8 @@
 #   process   preprocess + features (~1.7 GB into proc/, features into out/); needs empty proc/ and out/
 #   frozen    the frozen analysis: select, calib, null, positive control, injections, validation,
 #             control gate, target, Java control, physics, single-band fits
-#   post      control gate, target, physics, and the post-hoc analyses (FREEZE_AMENDMENTS.md section 3)
+#   post      control gate, target, physics, and the post-hoc analyses (FREEZE_AMENDMENTS.md section 3;
+#             posthoc_casy2019.py and posthoc_java.py added in v1.1.0)
 # Needs Python 3.14 with requirements.txt (numpy, scipy, obspy). Set PYTHON=/path/to/python to choose it.
 # Set REUSE=1 to allow running `process` over an existing proc/ or out/ (cached days are not revalidated).
 set -euo pipefail
@@ -76,6 +77,8 @@ do_post() {
   run posthoc_tmask.py run island
   run posthoc_tail.py
   run taper_check.py
+  run posthoc_casy2019.py           # v1.1.0: Anderson 2019 IU.CASY pick in the frozen search
+  run posthoc_java.py               # v1.1.0: single-location post-hoc check, 2026 Java candidate
 }
 
 inputs
